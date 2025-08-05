@@ -16,7 +16,7 @@ frontend-se/
 │   ├── supabaseClient.js # Supabase-Verbindung (Singleton)
 │   └── App.jsx           # Einstiegspunkt der React-App
 ├── supabase/              # Exportierte Supabase-Datenstrukturen (Policies, Tabellen als JSON)
-├── .env                  # Umgebungsvariablen (nicht mitgeübertragen!)
+├── .env                  # Umgebungsvariablen (nicht übertragen!)
 ├── index.html            # Einstiegspunkt für Vite
 ├── package.json          # Projektabhängigkeiten & Skripte
 ├── tailwind.config.js    # TailwindCSS Konfiguration
