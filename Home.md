@@ -57,7 +57,7 @@ Alle Dokumentationsseiten findest du in der Seitenleiste oder hier:
 
 ## ✨ Mitwirkende
 
-* 👨‍💻 **Projektleitung & Entwicklung**: [[Michael Weber](https://github.com/Michael-Cool)](https://github.com/Michael-Cool), Niklas Theiler, [[Rusmir Omerovic](https://github.com/RusmirOmerovic)](https://github.com/RusmirOmerovic)
+* 👨‍💻 **Projektleitung & Entwicklung**: [[Michael Weber](https://github.com/Michael-Cool)], Niklas Theiler, [[Rusmir Omerovic](https://github.com/RusmirOmerovic)]
 * 🤖 Technische Assistenz & Dokumentation: ChatGPT (OpenAI)
 
 ---
