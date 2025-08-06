@@ -1,1 +1,1 @@
-![Matrix Code](assets/matrix.jpg)
+![Matrix Code](assets/matrix-illustration.jpg)
