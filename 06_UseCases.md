@@ -1,4 +1,4 @@
-### ✅ 06 – Anwendungsfälle (Use Cases)
+# ✅ 06 – Anwendungsfälle (Use Cases)
 
 In diesem Abschnitt werden typische Anwendungsfälle der Webanwendung *frontend-se* beschrieben. Die Szenarien zeigen auf, wie unterschiedliche Rollen mit dem System interagieren und welche Funktionalitäten im Alltag relevant sind.
 
