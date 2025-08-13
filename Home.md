@@ -36,8 +36,8 @@ Tutor\:innen können:
 
 Alle Dokumentationsseiten findest du in der Seitenleiste oder hier:
 
-* [[📌 Projektstatus](https://github.com/RusmirOmerovic/frontend-se/wiki/Home/Projektstatus)](Projektstatus)
-* [[🧱 Projektstruktur](https://github.com/RusmirOmerovic/frontend-se/wiki/Home/01_Projektstruktur)](01_Projektstruktur)
+* 📌[Projektstatus](https://github.com/RusmirOmerovic/frontend-se/wiki/Home/Projektstatus)
+* 🧱 [01-Projektstruktur](https://github.com/RusmirOmerovic/frontend-se/wiki/Home/01_Projektstruktur)
 * [[🗃️ Supabase & Datenbank](https://github.com/RusmirOmerovic/frontend-se/wiki/Home/02_Supabase)](02_Supabase)
 * [[🔌 API & Datenfluss](https://github.com/RusmirOmerovic/frontend-se/wiki/Home/03_API)](03_API)
 * [[🚀 Deployment mit Vercel](https://github.com/RusmirOmerovic/frontend-se/wiki/Home/04_Deployment)](04_Deployment)
