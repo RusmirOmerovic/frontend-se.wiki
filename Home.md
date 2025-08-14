@@ -51,7 +51,7 @@ Alle Dokumentationsseiten findest du in der Seitenleiste oder hier:
 ## 📥 Repository & Live-Demo
 
 * **GitHub Repo**: [frontend-se - https://github.com/RusmirOmerovic/frontend-se](https://github.com/RusmirOmerovic/frontend-se)
-* **Live**: [Vercel Deployment - https://frontend-se.vercel.app/](https://frontend-se.vercel.app/)
+* **Live**: [Vercel Deployment - https://frontend-se-cyan.vercel.app/](https://frontend-se-cyan.vercel.app/)
 
 ---
 
