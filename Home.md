@@ -38,20 +38,20 @@ Alle Dokumentationsseiten findest du in der Seitenleiste oder hier:
 
 * 📌[Projektstatus](https://github.com/RusmirOmerovic/frontend-se/wiki/Home/Projektstatus)
 * 🧱 [01-Projektstruktur](https://github.com/RusmirOmerovic/frontend-se/wiki/Home/01_Projektstruktur)
-* 🗃️ [Supabase & Datenbank](https://github.com/RusmirOmerovic/frontend-se/wiki/Home/02_Supabase)](02_Supabase)
-* 🔌 [API & Datenfluss](https://github.com/RusmirOmerovic/frontend-se/wiki/Home/03_API)](03_API)
-* 🚀 [Deployment mit Vercel](https://github.com/RusmirOmerovic/frontend-se/wiki/Home/04_Deployment)](04_Deployment)
-* 🛡️ [RLS Policies](https://github.com/RusmirOmerovic/frontend-se/wiki/Home/05_RLS_Policies)](05_RLS_Policies)
-* 🧪 [Anwendungsfälle (Use Cases)](https://github.com/RusmirOmerovic/frontend-se/wiki/Home/06_UseCases)](06_UseCases)
-* 🐞 [Bekannte Fehler & Hinweise](https://github.com/RusmirOmerovic/frontend-se/wiki/Home/07_Fehlertabelle)](07_Fehlertabelle)
-* ✨ [Zukunftsideen & Erweiterungen](https://github.com/RusmirOmerovic/frontend-se/wiki/Home/08_Zukunftsideen)](08_Zukunftsideen)
+* 🗃️ [Supabase & Datenbank](https://github.com/RusmirOmerovic/frontend-se/wiki/Home/02_Supabase)
+* 🔌 [API & Datenfluss](https://github.com/RusmirOmerovic/frontend-se/wiki/Home/03_API)
+* 🚀 [Deployment mit Vercel](https://github.com/RusmirOmerovic/frontend-se/wiki/Home/04_Deployment)
+* 🛡️ [RLS Policies](https://github.com/RusmirOmerovic/frontend-se/wiki/Home/05_RLS_Policies)
+* 🧪 [Anwendungsfälle (Use Cases)](https://github.com/RusmirOmerovic/frontend-se/wiki/Home/06_UseCases)
+* 🐞 [Bekannte Fehler & Hinweise](https://github.com/RusmirOmerovic/frontend-se/wiki/Home/07_Fehlertabelle)
+* ✨ [Zukunftsideen & Erweiterungen](https://github.com/RusmirOmerovic/frontend-se/wiki/Home/08_Zukunftsideen)
 
 ---
 
 ## 📥 Repository & Live-Demo
 
-* **GitHub Repo**: [frontend-se](https://github.com/RusmirOmerovic/frontend-se)
-* **Live**: [Vercel Deployment](https://frontend-se.vercel.app/)
+* **GitHub Repo**: [frontend-se - https://github.com/RusmirOmerovic/frontend-se](https://github.com/RusmirOmerovic/frontend-se)
+* **Live**: [Vercel Deployment - https://frontend-se.vercel.app/](https://frontend-se.vercel.app/)
 
 ---
 
